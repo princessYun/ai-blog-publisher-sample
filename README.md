@@ -1,4 +1,4 @@
-# AI Blog Publisher — 공개 샘플
+# ai-blog-publisher-sample
 
 네이버 블로그 글 작성·검토·발행을 돕는 개인 포트폴리오 프로젝트의 공개 문서 저장소입니다.
 
