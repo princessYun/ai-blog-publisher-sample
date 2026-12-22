@@ -1,0 +1,47 @@
+# Local environment settings; keep example templates publishable.
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local.env
+
+# Browser profiles and persistent user data.
+.browser-profile/
+.browser-profiles/
+browser-profile/
+browser-profiles/
+browser-data/
+user-data-dir/
+chrome-user-data/
+chromium-user-data/
+
+# Authentication state, cookies, sessions, and credentials.
+.auth/
+playwright/.auth/
+auth.json
+auth-state*.json
+storage-state*.json
+storageState*.json
+cookies*.json
+cookies*.txt
+session-state*.json
+session.json
+credentials*.json
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Browser diagnostic artifacts may contain private page or session data.
+playwright-report/
+test-results/
+traces/
+screenshots/
+*.har
+*.log
+
+# Local editor and operating system files.
+.DS_Store
+Thumbs.db
